@@ -1,0 +1,28 @@
+﻿# Build outputs
+bin/
+obj/
+*.exe
+*.dll
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio files
+.vs/
+.vscode/
+
+# Build results
+[Dd]ebug/
+[Rr]elease/
+x64/
+x86/
+
+# Dotnet tooling
+.dotnet/
+packages/
+
+# Logs
+*.log

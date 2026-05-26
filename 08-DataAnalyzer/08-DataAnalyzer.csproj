@@ -1,0 +1,18 @@
+﻿using System;
+using System.Linq;
+using System.Collections.Generic;
+
+namespace DataAnalyzerApp
+# Create DataAnalyzer project
+New-Item -ItemType Directory -Force -Path "C:\Users\Jst_morgan\Desktop\Visual Studio\C#\08-DataAnalyzer"
+Set-Location "C:\Users\Jst_morgan\Desktop\Visual Studio\C#\08-DataAnalyzer"
+
+@'
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+</Project>
